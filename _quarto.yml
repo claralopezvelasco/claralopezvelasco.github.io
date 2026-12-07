@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "bio"
+  title: "Clara López Velasco"
   navbar:
     left:
       - href: index.qmd
