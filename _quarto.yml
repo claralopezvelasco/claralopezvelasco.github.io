@@ -4,8 +4,9 @@ project:
 
 website:
   title: "Clara López Velasco"
-  navbar:
-    left:
+  navbar: 
+    background: "#a7b7d6"
+    right:
       - href: index.qmd
         text: Home
       - about.qmd
@@ -14,10 +15,9 @@ website:
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - bootswatch
     css: styles.css
-    toc: true
+    toc: false
 
 
 

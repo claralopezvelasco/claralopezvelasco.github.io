@@ -2,8 +2,10 @@
 title: "About"
 ---
 
-About this site
+I'm a PhD researcher at the University of Glasgow, where I study how shift work and circadian disruption affect long-term health in police officers and staff. Before this, I completed my [BSc in Psychology](https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/psychology-bsc) at University College London, then moved to Edinburgh for an [MSc in Integrative Neuroscience](https://study.ed.ac.uk/programmes/postgraduate-research/196-integrative-neuroscience). After my MSc, I did an internship at the [Centre for Chronobiology](https://www.chronobiology.ch/) in Basel, investigating the phase-advancing effects of morning light ([López-Velasco et al., 2026](https://doi.org/10.1111/jpi.70134)).
 
-```{r}
-1 + 1
-```
+![](research_pic.png){width=50% fig-align="center"}
+
+Alongside my PhD, I'm completing a COSCA certificate in [Counselling Skills](https://www.flourishcounsellingtraining.com/cosca-certificate-course) and working as a tutor in [Statistics and Data Analysis](https://uoepsy.github.io/dapr1/2627/) at the University of Edinburgh. Outside of work, I love anything active or creative: I usually climb mountains in the summer and paint mountains in the winter.
+
+![](art_pic.png){width=50% fig-align="center"}

@@ -3,5 +3,14 @@ title: "Research"
 editor: visual
 ---
 
-# Title
-This is a test
+### PhD Research
+In my PhD, I use longitudinal health data from police officers and staff to study
+
+* whether shift work is linked to cancer risk,
+* how night shift work affects the risk of cardiometabolic disease, and which groups are most at risk,
+* which features of a night shift schedule are linked to markers of cardiometabolic risk,
+* how genetic variation influences the health risks of shift work.
+
+### Publications
+
+**López-Velasco, C.**, Reichert, C. F., & Cajochen, C. (2026). [Can Morning Light Phase Advance Human Melatonin Rhythms in Less Than 24 h?](https://doi.org/10.1111/jpi.70134) *Journal of Pineal Research*, 78(2), e70134.

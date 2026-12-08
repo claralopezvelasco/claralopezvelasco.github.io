@@ -1,11 +1,18 @@
 ---
-title: "bio"
+title: "hi!"
+image: pic3.jpeg
+about: 
+  template: jolla
+  image-shape: round
+  image-width: 10em
+  links: 
+    - text: Email
+      icon: envelope
+      href: mailto:c.lopez-velasco.1@research.gla.ac.uk
+    - text: LinkedIn
+      icon: linkedin
+      href: https://www.linkedin.com/in/claralv/
+    - text: ORCID
+      icon: person-badge
+      href: https://orcid.org/0009-0005-1221-5353
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
